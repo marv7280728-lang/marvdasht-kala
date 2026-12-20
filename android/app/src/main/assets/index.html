@@ -18,6 +18,43 @@
 .bottom{position:fixed;z-index:5;bottom:0;left:0;right:0;background:#ffffffed;backdrop-filter:blur(16px);border-top:1px solid #e8eee9;padding:9px 16px calc(9px + env(safe-area-inset-bottom))}.nav{max-width:590px;margin:auto;display:flex;justify-content:space-around;align-items:center}.nav button{border:0;background:transparent;color:#89958d;font:600 9px Vazirmatn;display:flex;flex-direction:column;align-items:center;gap:3px;min-width:55px}.nav svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.8}.nav .selected{color:var(--green)}.cart-nav{position:relative}.bubble{position:absolute;top:-5px;left:2px;min-width:17px;height:17px;border-radius:20px;background:var(--orange);color:white;font:700 9px Vazirmatn;display:grid;place-items:center;padding:0 4px}
 .cart-panel{position:fixed;z-index:10;inset:0;background:#10221770;display:none;align-items:flex-end}.cart-panel.open{display:flex}.sheet{width:100%;max-width:620px;margin:auto;background:#fff;border-radius:24px 24px 0 0;padding:20px 18px calc(22px + env(safe-area-inset-bottom));max-height:82vh;overflow:auto}.sheet-head{display:flex;justify-content:space-between;align-items:center}.sheet h2{font-size:17px;margin:0}.close{border:0;background:#f0f4f1;border-radius:10px;width:34px;height:34px;font-size:20px;color:#617166}.cart-lines{margin:14px 0}.cart-line{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding:10px 0;font-size:12px}.checkout{width:100%;border:0;border-radius:14px;background:var(--green);color:#fff;padding:14px;font:800 13px Vazirmatn;margin-top:12px}.empty{text-align:center;padding:26px;color:var(--muted);font-size:12px}
 @media(min-width:520px){.products{grid-template-columns:repeat(3,minmax(0,1fr))}.photo{height:125px}}
+
+/* Premium storefront refinement */
+body{background:linear-gradient(180deg,#f6faf7 0,#f8faf8 45%,#f4f7f4 100%);letter-spacing:-.12px}
+.top{position:sticky;top:0;z-index:4;background:#f7faf7ed;backdrop-filter:blur(14px);margin:0 -16px;padding:12px 16px;border-bottom:1px solid #e8eee9}
+.mark{border-radius:15px;box-shadow:0 8px 18px #08744335;position:relative}
+.mark:after{content:"";position:absolute;inset:-4px;border:1px solid #0a8a5020;border-radius:19px}
+.hero{min-height:188px;padding:24px 21px;background:linear-gradient(118deg,#06462e 0%,#087443 58%,#11965a 100%);box-shadow:0 15px 32px #075d3a25}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 92% 10%,#ffffff18,transparent 35%),linear-gradient(90deg,transparent 50%,#ffffff05)}
+.hero h1{font-size:25px;letter-spacing:-.7px;text-shadow:0 2px 8px #003d2530}
+.hero-art{font-size:78px;left:18px;bottom:19px;transform:rotate(-9deg);opacity:.96}
+.search{margin-top:16px}
+.search input{height:55px;border-radius:18px;padding-right:50px;box-shadow:0 8px 22px #143b1e0a}
+.section-head{margin-top:22px;margin-bottom:13px}
+.section-head strong{font-size:15px;letter-spacing:-.3px}
+.categories{gap:10px}
+.cat-icon{height:62px;border-radius:19px;box-shadow:0 5px 13px #143b1e07}
+.category.active .cat-icon{box-shadow:inset 0 0 0 1px #b8dfc5,0 6px 15px #08744310}
+.promo{position:relative;overflow:hidden;padding:15px 16px;border-radius:20px;box-shadow:0 7px 18px #9a5c1b0a}
+.promo:after{content:"";position:absolute;width:90px;height:90px;border:1px solid #e7a86c40;border-radius:50%;left:-24px;top:-40px;box-shadow:0 0 0 13px #e7a86c12}
+.promo strong{font-size:13px}.promo small{display:block;margin-top:3px}
+.product{padding:9px;border-radius:20px;box-shadow:0 7px 20px #173a1d09;transition:transform .18s ease,box-shadow .18s ease;border-color:#e7eee8}
+.product:active{transform:scale(.985)}
+.photo{height:118px;border-radius:15px;background:radial-gradient(circle at 50% 42%,#fff 0 23%,transparent 24%),linear-gradient(145deg,#f1f8f2,#e6f1e8)}
+.photo:after{content:"";position:absolute;inset:0;border:1px solid #ffffff80;border-radius:15px;pointer-events:none}
+.photo .fresh{box-shadow:0 2px 7px #183d2010}
+.product h3{font-size:12px;margin-top:11px}
+.price{font-size:12px;white-space:nowrap}
+.plus{width:35px;height:35px;border-radius:13px;box-shadow:0 5px 12px #0874432b;cursor:pointer}
+.qty{background:#edf8f0;border-radius:12px;padding:3px 4px;gap:6px}
+.qty button{width:27px;height:27px;background:#fff;box-shadow:0 2px 5px #163b1e10}
+.disclaimer{background:#f4faf5;border:1px solid #dcebe0;border-radius:17px}
+.bottom{box-shadow:0 -8px 25px #173a1d0a}
+.nav button{font-size:9px;min-width:57px;padding:3px 0}
+.nav .selected{font-weight:900}
+.sheet{box-shadow:0 -10px 40px #10221718}
+.checkout{box-shadow:0 7px 18px #08744330}
+@media(min-width:520px){.photo{height:132px}}
 </style></head>
 <body><main class="app">
 <header class="top"><div class="brand"><div class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 2-1.6L21 8H6"/><circle cx="10" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/></svg></div><div><strong>مرودشت کالا</strong><small>خرید آسان، زندگی راحت‌تر</small></div></div><div class="location">⌖ <span>ارسال به</span> <b>مرودشت</b>⌄</div></header>
@@ -34,8 +71,12 @@
 <button class="category" onclick="setCat('صبحانه',this)"><span class="cat-icon">🍯</span>صبحانه</button>
 <button class="category" onclick="setCat('خانه',this)"><span class="cat-icon">🧽</span>خانه</button>
 </div>
-<div class="promo"><div><strong>خریدت رو راحت‌تر کن 🌿</strong><small>کالاهای مورد نیازت رو به سبد اضافه کن</small></div><span>🧺</span></div>
-<div class="section-head"><strong id="productTitle">پیشنهادهای امروز</strong><a onclick="setCat('همه')">همه محصولات ←</a></div>
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:15px 0 3px">
+<div style="background:#fff;border:1px solid #e7eee8;border-radius:14px;padding:9px 5px;text-align:center"><div style="font-size:19px">🛵</div><b style="font-size:9px;color:#355541">ارسال در مرودشت</b></div>
+<div style="background:#fff;border:1px solid #e7eee8;border-radius:14px;padding:9px 5px;text-align:center"><div style="font-size:19px">🧾</div><b style="font-size:9px;color:#355541">تأیید پیش از خرید</b></div>
+<div style="background:#fff;border:1px solid #e7eee8;border-radius:14px;padding:9px 5px;text-align:center"><div style="font-size:19px">🤝</div><b style="font-size:9px;color:#355541">هماهنگی جایگزین</b></div>
+</div><div class="promo"><div><strong>خریدت رو راحت‌تر کن 🌿</strong><small>کالاهای مورد نیازت رو انتخاب کن؛ هماهنگی خرید با ما</small></div><span>🧺</span></div>
+<div class="section-head"><strong id="productTitle">منتخب‌های مرودشت کالا</strong><a onclick="setCat('همه')">همه محصولات ←</a></div>
 <section class="products" id="items"></section>
 <div class="disclaimer"><span>ⓘ</span><div><b>تأیید نهایی سفارش</b><br>موجودی و قیمت نهایی کالاها پس از ثبت درخواست بررسی و تأیید می‌شود. در صورت نبود کالا، پیش از جایگزینی با شما هماهنگ خواهیم کرد.</div></div>
 </main>
